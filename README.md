@@ -1,4 +1,4 @@
-# Free WHOIS Lookup APIs
+# WHOIS Lookup
 
 Free WHOIS Lookup APIs by WhoisDataCenter.
 
